@@ -1,4 +1,4 @@
-# <project_name>
+# email-builder
 
 ## Class diagram
 
